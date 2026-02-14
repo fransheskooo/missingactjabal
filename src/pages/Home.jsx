@@ -56,7 +56,7 @@ function Home() {
             {loading && <div className="loading">Loading movies...</div>}
             {error && <div className="error">Error: {error}</div>}
             
-            <div className="movie-grid">
+            <div className="movies-grid">
                 {movies.map((movie) => (
                     <MovieCard key={movie.id} movie={movie} />
                 ))}
